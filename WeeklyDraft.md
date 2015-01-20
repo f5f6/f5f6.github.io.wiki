@@ -1,3 +1,4 @@
+原始素材列表，编辑们每期会选出一些内容放入。
 
 # DevOps
 
@@ -6,10 +7,6 @@
 - [关于DevOps你必须知道的11件事](http://www.infoq.com/cn/articles/11devops)
 - [DevOps ≠ Chef/Puppet](http://www.infoq.com/cn/articles/devops-is-not-equal-chef-puppet)
 - [DevOps的各个阶段](http://www.infoq.com/cn/articles/wide-range-devops)
-
-# 技术雷达
-
-[Thoughtworks技术雷达历年A-Z整理版](http://www.thoughtworks.com/radar/a-z)，thoughtworks的雷达升级了，不止是一期期的PDF，还可以在线上查看历年所有的item及其评价的变迁。
 
 # 语言
 
