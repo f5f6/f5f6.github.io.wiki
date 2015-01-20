@@ -9,7 +9,7 @@
 
 # 技术雷达
 
-[Thoughtworks技术雷达历年A-Z整理版](http://www.thoughtworks.com/radar/a-z)，thoughtworks的雷达升级了，不止是一期期的PDF，还可以在线上查询所有的item及其评价的变迁。
+[Thoughtworks技术雷达历年A-Z整理版](http://www.thoughtworks.com/radar/a-z)，thoughtworks的雷达升级了，不止是一期期的PDF，还可以在线上查看历年所有的item及其评价的变迁。
 
 # 语言
 
