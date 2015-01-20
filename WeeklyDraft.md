@@ -30,11 +30,11 @@
 # ESB
 
 [Zato ESB](https://zato.io/docs/2.0/)
-: ESB(Enterprise Service Bus)本是JavaEE的传统领域。 Zato这个Python的家伙突然进场，还说自己是Written by pragmatists for pragmatists。但感觉因为足够晚进场, 它的功能集，的确是我心目中ESB该有的功能集， 不同于已没听什么人用的ServiceMix，也不同于类库级别的Apache Camel： [中文教程](http://www.infoq.com/cn/articles/zato)，[官方教程](https://zato.io/docs/2.0/tutorial/01.html) -- Calvin
+: Zato自称是Written by pragmatists for pragmatists的ESB(Enterprise Service Bus)。 感觉因为足够晚进场, 它的功能集，的确是我心目中ESB该有的功能集， 不同于已没听什么人用的ServiceMix，也不同于类库级别的Apache Camel： [中文教程](http://www.infoq.com/cn/articles/zato)，[官方教程](https://zato.io/docs/2.0/tutorial/01.html) -- Calvin
 
 #开发工具
 
-[jhipster](http://jhipster.github.io/), 对于重复编写领域对象的增删改查的管理应用，不胜其烦的业界一直做着两种努力，一是通过基类和默认大于配置，使得尽量少的代码， 比如RoR， 一就是生成代码，只要设定领域对象的属性，就能生成从前到后全套的管理功能。 两者并不互斥。 JHipster就是两者最新的结合， 基于 Angular.js　＋Spring Boot的架构。 -- Junxiong/Calvin
+[Jhipster](http://jhipster.github.io/), 对于重复编写领域对象的增删改查的管理应用，不胜其烦的业界一直做着两种努力，一是通过强基类和默认大于配置，使得代码尽量少， 比如RoR； 一就是生成代码，用户设定领域对象的属性，生成从前到后全套的管理功能。 两者并不互斥，JHipster就是两者最新的结合， 基于 Angular.js　＋Spring Boot的架构。 -- Junxiong/Calvin
 
 # 下下期素材
 
