@@ -22,11 +22,9 @@
 [淘宝RocketMQ与Apache Kafka对比](https://github.com/alibaba/RocketMQ/wiki/rmq_vs_kafka), 淘宝将scala写的Kafka， 用java又写了一遍。 -- Calvin    
 对阿里的这个MQ的评论：其用Java对Kafka重新根据自己的需求做了再次实现，而对扩展功能并不开源其实是某种意义的剽窃 -- Duff
 
-[nats](http://nats.io/) Go写的消息语言，非持久化非事务化所以性能很高 -- Bell Fan
+[nats](http://nats.io/) Go写的消息语言，非持久化非事务化，性能很高 -- Bell Fan
 
-# ESB
-#素材集合
-
+# 架构选型
 
 [Zato ESB](https://zato.io/docs/2.0/)
 : Zato自称是Written by pragmatists for pragmatists的ESB(Enterprise Service Bus)。 感觉因为足够晚进场, 它的功能集，的确是我心目中ESB该有的功能集， 不同于已没听什么人用的ServiceMix，也不同于类库级别的Apache Camel： [中文教程](http://www.infoq.com/cn/articles/zato)，[官方教程](https://zato.io/docs/2.0/tutorial/01.html) -- Calvin
