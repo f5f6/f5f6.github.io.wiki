@@ -10,7 +10,6 @@
 
 # 语言
 
-[Nashorn——在JDK 8中融合Java与JavaScript之力](http://www.infoq.com/cn/articles/nashorn) JDK8的新JavaScript引擎据说是JDK6时的2-10倍，另外Avatar.js可以在Java里跑Node.js及其类库， 然后Node.js里又再调用Java的类库。 --Calvin
 
 『了哥聊Scala』之如何使用SBT搭建开发工程  – written by Duff
 
@@ -38,7 +37,7 @@
 #架构实例
 
 [亿级用户下的新浪微博平台架构](http://mp.weixin.qq.com/s?__biz=MzA4ODAyOTI4Ng==&mid=201317014&idx=1&sn=51d985f13d2d22f7c49654ef7cda0167)
-: 哇，新年第一分钟发送微博808298条......等等，也才1.3万TPS嘛 -- Calvin
+: 一眼看去都是DIY开发的系统，有空再看看有什么值得学习的地方 -- Calvin
 
 # MicroService
 
