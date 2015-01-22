@@ -48,7 +48,4 @@ MicroService的一些文章
 [History of Apache Storm and lessons learned](http://nathanmarz.com/blog/history-of-apache-storm-and-lessons-learned.html)
 : Storm作者nathanmarz的夫子自述 -- Calvin
 
-## 未成熟素材
-[InfluxDB](http://influxdb.com/), 用Go编写，Graphite的挑战者，等它成熟了再推介
-
 
