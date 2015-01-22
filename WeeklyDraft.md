@@ -51,5 +51,6 @@ MicroService的一些文章
 # 未分类
 
 [The Twelve-Factor App](http://12factor.net/)
+
 : 介绍了开发 SaaS 应用应该考虑的一些原则，构建轻量化、无依赖，适应于云部署的应用。 【Leo荐】
 
