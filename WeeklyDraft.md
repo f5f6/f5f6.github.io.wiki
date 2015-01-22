@@ -28,7 +28,7 @@
 # 架构选型
 
 [Zato ESB](https://zato.io/docs/2.0/)
-: Zato自称是Written by pragmatists for pragmatists的ESB(Enterprise Service Bus)。 感觉因为足够晚进场, 它的功能集，的确是我心目中ESB该有的功能集， 不同于已没听什么人用的ServiceMix，也不同于类库级别的Apache Camel： [中文教程](http://www.infoq.com/cn/articles/zato)，[官方教程](https://zato.io/docs/2.0/tutorial/01.html) -- Calvin
+: Zato自称是Written by pragmatists for pragmatists的ESB(Enterprise Service Bus)。 感觉因为足够晚进场, 它的功能集，的确是我心目中ESB该有的功能集， 不同于已没听什么人用的ServiceMix，也不同于类库级别的Apache Camel： [中文教程](http://www.infoq.com/cn/articles/zato)，[官方教程](https://zato.io/docs/2.0/tutorial/01.html) 打算专门写一篇日志，分析ESB该有什么功能集--Calvin
 
 #开发工具
 
