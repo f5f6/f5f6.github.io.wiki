@@ -48,4 +48,8 @@ MicroService的一些文章
 [History of Apache Storm and lessons learned](http://nathanmarz.com/blog/history-of-apache-storm-and-lessons-learned.html)
 : Storm作者nathanmarz的夫子自述 -- Calvin
 
+# 未分类
+
+[The Twelve-Factor App](http://12factor.net/)
+: 介绍了开发 SaaS 应用应该考虑的一些原则，构建轻量化、无依赖，适应于云部署的应用。 【Leo荐】
 
