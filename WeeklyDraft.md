@@ -10,8 +10,13 @@
 
 # 语言
 
-
 『了哥聊Scala』之如何使用SBT搭建开发工程  – written by Duff
+
+[Getting Start With Sbt](http://aleung.github.io/blog/2014/12/26/getting-start-with-sbt/)
+: sbt初学者的快速参考 【Leo】
+
+[Ivy Introduction for Maven User](http://aleung.github.io/blog/2014/12/26/ivy-introduction-for-maven-user/)
+: sbt 使用 Ivy 做依赖管理，这里从熟悉 Maven 的用户的角度简单描述一下 Ivy。【Leo】
 
 # MQ
 
