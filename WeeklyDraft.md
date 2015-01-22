@@ -1,8 +1,8 @@
 原始素材列表，编辑们每期会选出一些内容放入。
 
-# DevOps
+# DevOps for (x)aas
 
-为今年的XXXAsService 预热, 聚合成一篇文章，会加上自己的分析。-- calvin
+为今年的(XXX)AsService 预热, 聚合成一篇文章，会加上自己的分析。-- calvin
 
 - [关于DevOps你必须知道的11件事](http://www.infoq.com/cn/articles/11devops)
 - [DevOps ≠ Chef/Puppet](http://www.infoq.com/cn/articles/devops-is-not-equal-chef-puppet)
