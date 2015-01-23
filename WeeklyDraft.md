@@ -30,10 +30,13 @@
 
 [nats](http://nats.io/) Go写的消息语言，非持久化非事务化，性能很高 -- Bell Fan
 
-# 架构选型
+# ESB/API Management
 
 [Zato ESB](https://zato.io/docs/2.0/)
 : Zato自称是Written by pragmatists for pragmatists的ESB(Enterprise Service Bus)。 感觉因为足够晚进场, 它的功能集，的确是我心目中ESB该有的功能集， 不同于已没听什么人用的ServiceMix，也不同于类库级别的Apache Camel： [中文教程](http://www.infoq.com/cn/articles/zato)，[官方教程](https://zato.io/docs/2.0/tutorial/01.html) 打算专门写一篇日志，分析ESB该有什么功能集--Calvin
+
+[Node-RED](http://nodered.org/)
+: IBM的开源产品，立足于Node.js，自称是“用于连接物联网的可视化工具”, 它让开发人员可以使用一种基于浏览器的流程编辑器, 连接诸多设备、服务和API -- Wenzheng Zhu
 
 #开发工具
 
@@ -54,6 +57,10 @@ MicroService的一些文章
 
 [History of Apache Storm and lessons learned](http://nathanmarz.com/blog/history-of-apache-storm-and-lessons-learned.html)
 : Storm作者nathanmarz的夫子自述 -- Calvin
+
+[Getting start with Storm 中文版](http://ifeve.com/getting-started-with-stom-index/) 
+: Storm是流式处理大数据的框架, 可处理物联网传感器上传的海量数据, [英文原版](http://it-ebooks.info/book/888/) -- Calvin
+
 
 # 未分类
 
