@@ -15,7 +15,7 @@
 
 # 架构
 
-[计划]《程序员必读之软件架构(Software Architecture for Developers)》读书笔记， [codingthearchitecture.com/](http://codingthearchitecture.com/)网站作者 Simon Brown的书， 一个编码的架构师，一直是我的职业模板。 -- Calvin
+[计划]《程序员必读之软件架构(Software Architecture for Developers)》读书笔记， [codingthearchitecture.com/](http://codingthearchitecture.com/)网站作者 Simon Brown的书， 编码的架构师，一直是我的职业模板。 -- Calvin
 
 # MQ
 
