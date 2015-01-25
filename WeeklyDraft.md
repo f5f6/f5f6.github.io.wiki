@@ -96,4 +96,4 @@
 
 好像要购买才可以用 --duff
 
-[Hazelcast] (http://neway6655.github.io/hazelcast/2014/10/31/hazelcast-split-brain/), Hazelcast脑裂的产生过程及自动恢复分析。 -- Neway
+[Hazelcast Split Brain] (http://neway6655.github.io/hazelcast/2014/10/31/hazelcast-split-brain/), Hazelcast脑裂的产生过程及自动恢复分析。 -- Neway
