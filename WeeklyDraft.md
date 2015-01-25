@@ -54,11 +54,13 @@
 [Getting start with Storm 中文版](http://ifeve.com/getting-started-with-stom-index/) 
 : Storm是流式处理大数据的框架, 可处理物联网传感器上传的海量数据, [英文原版](http://it-ebooks.info/book/888/) -- Calvin
 
-# MicroService
+# SOA
 
 （针对S字头产品的模块化计划）
 
 [计划] MicroService的一些文章 -- Calvin
+
+[计划] 互联网公司的富客户端的服务化框架。 -- David?
 
 
 # (X)AAS
@@ -71,6 +73,9 @@
 [Issues2][The Twelve-Factor App](http://12factor.net/)
 : 介绍了开发 SaaS 应用应该考虑的一些原则，构建轻量化、无依赖，适应于云部署的应用。 【Leo荐】
 
+# Cloud
+
+[计划] Openstack, Docker的一些文章，尤其是网络配置的。
 
 #开发工具
 
