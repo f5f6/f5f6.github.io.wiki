@@ -10,6 +10,8 @@
 
 # 语言
 
+同事们关于Haskell,Scala的超长讨论与诗一首 http://calvin1978.blogcn.com/articles/haskell.html - written by SAT
+
 『了哥聊Scala』之如何使用SBT搭建开发工程  – written by Duff
 
 [Getting Start With Sbt](http://aleung.github.io/blog/2014/12/26/getting-start-with-sbt/)
@@ -20,15 +22,18 @@
 
 # MQ
 
+MQTT的入门介绍与资料整理 -- Bell Fan
+
+
 [Dissecting message queues](http://www.bravenewgeek.com/dissecting-message-queues/)
 ：对ActiveMQ, RabbitMQ, Kafka, Nats, Redis的对比与介绍。 --Bell Fan
 
 [Apache Kafka：下一代分布式消息系统](http://www.infoq.com/cn/articles/apache-kafka)
 : 一个特立独行的MQ系统，名字就是卡夫卡， 变成甲壳虫的卡夫卡， 扩展性是它对ActiveMQ， RabbitMQ们骄傲的地方 -- Calvin    
 [淘宝RocketMQ与Apache Kafka对比](https://github.com/alibaba/RocketMQ/wiki/rmq_vs_kafka), 淘宝将scala写的Kafka， 用java又写了一遍。 -- Calvin    
-对阿里的这个MQ的评论：其用Java对Kafka重新根据自己的需求做了再次实现，而对扩展功能并不开源其实是某种意义的剽窃 -- Duff
+(对阿里的这个MQ的评论：其用Java对Kafka重新根据自己的需求做了再次实现，而对扩展功能并不开源其实是某种意义的剽窃 -- Duff, 放评论部分？)
 
-[nats](http://nats.io/) Go写的消息语言，非持久化非事务化，性能很高 -- Bell Fan
+[nats](http://nats.io/) Go写的消息语言，性能很高， 不过非持久化非事务化， -- Bell Fan
 
 # ESB/API Management
 
@@ -44,10 +49,6 @@
 
 [PlantUML 简介](http://www.slideshare.net/aleung/plantuml)，slides，需要翻墙访问。【Leo】
 
-#架构实例
-
-[亿级用户下的新浪微博平台架构](http://mp.weixin.qq.com/s?__biz=MzA4ODAyOTI4Ng==&mid=201317014&idx=1&sn=51d985f13d2d22f7c49654ef7cda0167)
-: 一眼看去都是DIY开发的系统，有空再看看有什么值得学习的地方 -- Calvin
 
 # MicroService
 
