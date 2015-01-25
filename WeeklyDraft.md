@@ -56,7 +56,7 @@ MicroService的一些文章
 : Storm是流式处理大数据的框架, 可处理物联网传感器上传的海量数据, [英文原版](http://it-ebooks.info/book/888/) -- Calvin
 
 
-# 未分类
+# (X)AAS
 
 [站在岸上看DEVOPS](http://calvin1978.blogcn.com/articles/devops.html) 
 : 项目今年要试水(X)AAS，尝试运维自己的产品，便离不开这几年最热的单词—DEVOPS。 趁还在岸上，理解下DEVOPS。-- written by Calvin
@@ -64,6 +64,7 @@ MicroService的一些文章
 [The Twelve-Factor App](http://12factor.net/)
 : 介绍了开发 SaaS 应用应该考虑的一些原则，构建轻量化、无依赖，适应于云部署的应用。 【Leo荐】
 
+# 未分类
 [Astral](https://app.astralapp.com/dashboard)
 : 当在 GitHub 里收藏（加星）了好多好多的项目后，要查找某个项目就不是那么容易的事情。Astral帮助你用自定义的tag来管理这些项目，还能快速浏览项目的README。 【Leo荐】
 
