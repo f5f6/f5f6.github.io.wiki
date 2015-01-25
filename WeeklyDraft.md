@@ -65,16 +65,16 @@
 
 (针对S字头产品的(X)AAS 计划)
 
-[站在岸上看DEVOPS](http://calvin1978.blogcn.com/articles/devops.html) 
+[Issues2][站在岸上看DEVOPS](http://calvin1978.blogcn.com/articles/devops.html) 
 : 项目今年要试水(X)AAS，尝试运维自己的产品，便离不开这几年最热的单词—DEVOPS。 趁还在岸上，理解下DEVOPS。-- written by Calvin
 
-[The Twelve-Factor App](http://12factor.net/)
+[Issues2][The Twelve-Factor App](http://12factor.net/)
 : 介绍了开发 SaaS 应用应该考虑的一些原则，构建轻量化、无依赖，适应于云部署的应用。 【Leo荐】
 
 
 #开发工具
 
-[Jhipster](http://jhipster.github.io/), 对于重复编写领域对象的增删改查的管理应用，不胜其烦的业界一直做着两种努力，一是通过强基类和默认大于配置，使得代码尽量少， 比如RoR； 一就是生成代码。 两者并不互斥，JHipster就是两者最新的结合， 基于 Angular.js　＋Spring Boot的架构。 -- Junxiong/Calvin
+[计划][Jhipster](http://jhipster.github.io/), 对于重复编写领域对象的增删改查的管理应用，不胜其烦的业界一直做着两种努力，一是通过强基类和默认大于配置，使得代码尽量少， 比如RoR； 一就是生成代码。 两者并不互斥，JHipster就是两者最新的结合， 基于 Angular.js　＋Spring Boot的架构， 考虑写成文章。 -- Junxiong/Calvin
 
 [Issues2][PlantUML 简介](http://www.slideshare.net/aleung/plantuml)，slides，需要翻墙访问。【Leo】
 
