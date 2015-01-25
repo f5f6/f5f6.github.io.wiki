@@ -3,7 +3,7 @@
 
 # 语言
 
-Issues2： [同事们关于FP语言讨论](http://f5f6.github.io/2015/01/25/ft-discussion/) - written by SAT
+[Issues2] [同事们关于FP语言讨论](http://f5f6.github.io/2015/01/25/ft-discussion/) - written by SAT
 
 『了哥聊Scala』之如何使用SBT搭建开发工程  – written by Duff
 
@@ -19,7 +19,7 @@ Issues2： [同事们关于FP语言讨论](http://f5f6.github.io/2015/01/25/ft-d
 
 # MQ
 
-(针对D指头产品)
+(针对D字头产品 及 S字头产品的MQ需求)
 
 [计划] MQTT的入门介绍与资料整理 -- Bell Fan
 
@@ -56,14 +56,14 @@ Issues2： [同事们关于FP语言讨论](http://f5f6.github.io/2015/01/25/ft-d
 
 # MicroService
 
-（针对模块化计划）
+（针对S字头产品的模块化计划）
 
 [计划] MicroService的一些文章 -- Calvin
 
 
 # (X)AAS
 
-(针对(X)AAS 计划)
+(针对S字头产品的(X)AAS 计划)
 
 [站在岸上看DEVOPS](http://calvin1978.blogcn.com/articles/devops.html) 
 : 项目今年要试水(X)AAS，尝试运维自己的产品，便离不开这几年最热的单词—DEVOPS。 趁还在岸上，理解下DEVOPS。-- written by Calvin
