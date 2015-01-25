@@ -95,3 +95,5 @@
 : ZenHub 提供的 Chrome 浏览器插件，为 GitHub 项目提供看板工具。ZenHub 插件还提供了其他一些便捷的小功能。 【Leo荐】
 
 好像要购买才可以用 --duff
+
+[Hazelcast] (http://neway6655.github.io/hazelcast/2014/10/31/hazelcast-split-brain/), Hazelcast脑裂的产生过程及自动恢复分析。 -- Neway
