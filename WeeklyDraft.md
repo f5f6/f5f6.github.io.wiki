@@ -1,16 +1,9 @@
 原始素材列表，编辑们每期会选出一些内容放入。
 
-# DevOps for (x)aas
-
-为今年的(XXX)AsService 预热, 聚合成一篇文章，会加上自己的分析。-- calvin
-
-- [关于DevOps你必须知道的11件事](http://www.infoq.com/cn/articles/11devops)
-- [DevOps ≠ Chef/Puppet](http://www.infoq.com/cn/articles/devops-is-not-equal-chef-puppet)
-- [DevOps的各个阶段](http://www.infoq.com/cn/articles/wide-range-devops)
 
 # 语言
 
-同事们关于Haskell,Scala的超长讨论与诗一首 http://calvin1978.blogcn.com/articles/haskell.html - written by SAT
+[同事们关于FP语言讨论](http://f5f6.github.io/2015/01/25/ft-discussion/) - written by SAT
 
 『了哥聊Scala』之如何使用SBT搭建开发工程  – written by Duff
 
@@ -64,6 +57,9 @@ MicroService的一些文章
 
 
 # 未分类
+
+[站在岸上看DEVOPS](http://calvin1978.blogcn.com/articles/devops.html) 
+: 项目今年要试水(X)AAS，尝试运维自己的产品，便离不开这几年最热的单词—DEVOPS。 趁还在岸上，理解下DEVOPS。-- written by Calvin
 
 [The Twelve-Factor App](http://12factor.net/)
 : 介绍了开发 SaaS 应用应该考虑的一些原则，构建轻量化、无依赖，适应于云部署的应用。 【Leo荐】
