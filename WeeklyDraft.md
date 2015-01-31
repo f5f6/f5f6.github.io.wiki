@@ -57,6 +57,8 @@
 [Getting start with Storm 中文版](http://ifeve.com/getting-started-with-stom-index/) 
 : Storm是流式处理大数据的框架, 可处理物联网传感器上传的海量数据, [英文原版](http://it-ebooks.info/book/888/) -- Calvin
 
+[Esper笔记](http://blog.csdn.net/luonanqin/article/category/1557469 ) ,相比四五百页的[官方文档](http://esper.codehaus.org/esper-5.1.0/doc/reference/en-US/html/index.html)，这十几篇笔记相当亲切。
+
 # SOA
 
 （针对S字头产品的模块化计划）
