@@ -67,7 +67,7 @@
 
 [计划] 互联网公司的富客户端的服务化框架。 -- David?
 
-系统集成模式之一:[标准化模式Normalizer](http://duffqiu.github.io/blog/2015/02/02/integration-pattern-normalizer/) – written by Duff
+系统集成模式之一:[标准化模式Normalizer](http://duffqiu.github.io/blog/2015/02/02/integration-pattern-normalizer/)以及[规范化数据流模式](http://duffqiu.github.io/blog/2015/02/02/integration-pattern-canonical-data-model/) – written by Duff
 
 # (X)AAS
 
