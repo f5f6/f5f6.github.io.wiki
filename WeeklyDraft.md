@@ -83,7 +83,7 @@
 
 [计划] Openstack, Docker的一些文章，尤其是网络配置的。
 
-[Virtualbox上修复centos7实例](http://duffqiu.github.io/blog/2015/02/02/fix-centos-virtualbox/) – written by Duff
+[Virtualbox上修复centos7实例](http://duffqiu.github.io/blog/2015/02/02/fix-centos-virtualbox/) – written by Duff&Junjun
 
 #开发工具
 
