@@ -67,6 +67,7 @@
 
 [计划] 互联网公司的富客户端的服务化框架。 -- David?
 
+系统集成模式之一:[标准化模式Normalizer](http://duffqiu.github.io/blog/2015/02/02/integration-pattern-normalizer/)
 
 # (X)AAS
 
@@ -81,6 +82,8 @@
 # Cloud
 
 [计划] Openstack, Docker的一些文章，尤其是网络配置的。
+
+[Virtualbox上修复centos7实例](http://duffqiu.github.io/blog/2015/02/02/fix-centos-virtualbox/)
 
 #开发工具
 
