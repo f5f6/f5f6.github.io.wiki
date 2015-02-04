@@ -15,13 +15,10 @@
 
 # 架构
 
-[计划]《程序员必读之软件架构(Software Architecture for Developers)》读书笔记， [codingthearchitecture.com/](http://codingthearchitecture.com/)网站作者 Simon Brown的书， 编码的架构师，一直是我的职业模板。 -- Calvin
 
 # MQ
 
 (针对D字头产品 及 S字头产品的MQ需求)
-
-[计划] MQTT的入门介绍与资料整理 -- Bell Fan
 
 [Dissecting message queues](http://www.bravenewgeek.com/dissecting-message-queues/)
 ：对ActiveMQ, RabbitMQ, Kafka, Nats, Redis的对比与介绍。 --Bell Fan
@@ -34,17 +31,11 @@
 [淘宝RocketMQ与Apache Kafka对比](https://github.com/alibaba/RocketMQ/wiki/rmq_vs_kafka), 淘宝将scala写的Kafka， 用java又写了一遍。 -- Calvin    
 (对阿里的这个MQ的评论：其用Java对Kafka重新根据自己的需求做了再次实现，而对扩展功能并不开源其实是某种意义的剽窃 -- Duff, 放评论部分？)
 
-[nats](http://nats.io/) Go写的消息语言，性能很高， 不过非持久化非事务化， -- Bell Fan
 
 # ESB / API Management
 
 (针对A字头产品)
 
-[计划][Zato ESB](https://zato.io/docs/2.0/)
-: Zato自称是Written by pragmatists for pragmatists的ESB(Enterprise Service Bus)。 感觉因为足够晚进场, 它的功能集，的确是我心目中ESB该有的功能集，打算用一片文章专门分析--Calvin
-
-[Node-RED](http://nodered.org/)
-: IBM的开源产品，立足于Node.js，自称是“用于连接物联网的可视化工具”, 它让开发人员可以使用一种基于浏览器的流程编辑器, 连接诸多设备、服务和API -- Wenzheng Zhu
 
 
 ## 大数据
@@ -63,18 +54,14 @@
 
 （针对S字头产品的模块化计划）
 
-[计划] MicroService的一些文章 -- Calvin
-
-[计划] 互联网公司的富客户端的服务化框架。 -- David?
-
 系统集成模式之一:[标准化模式Normalizer](http://duffqiu.github.io/blog/2015/02/02/integration-pattern-normalizer/)以及[规范化数据流模式](http://duffqiu.github.io/blog/2015/02/02/integration-pattern-canonical-data-model/) – written by Duff
 
 # (X)AAS
 
 (针对S字头产品的(X)AAS 计划)
 
-[Issues2][站在岸上看DEVOPS](http://calvin1978.blogcn.com/articles/devops.html) 
-: 项目今年要试水(X)AAS，尝试运维自己的产品，便离不开这几年最热的单词—DEVOPS。 趁还在岸上，理解下DEVOPS。-- written by Calvin
+[站在岸上看DEVOPS](http://calvin1978.blogcn.com/articles/devops.html) 
+: 项目今年要试水(X)AAS，尝试运维自己的产品，便离不开这几年最热的单词—DEVOPS。 趁还在岸上，理解下DEVOPS。-- written by Calvin (未完成)
 
 [Issues2][The Twelve-Factor App](http://12factor.net/)
 : 介绍了开发 SaaS 应用应该考虑的一些原则，构建轻量化、无依赖，适应于云部署的应用。 【Leo荐】
@@ -99,7 +86,5 @@
 
 [ZenHub](https://www.zenhub.io/)
 : ZenHub 提供的 Chrome 浏览器插件，为 GitHub 项目提供看板工具。ZenHub 插件还提供了其他一些便捷的小功能。 【Leo荐】
-
-好像要购买才可以用 --duff
 
 [Hazelcast Split Brain] (http://neway6655.github.io/hazelcast/2014/10/31/hazelcast-split-brain/), Hazelcast脑裂的产生过程及自动恢复分析。 -- Neway
