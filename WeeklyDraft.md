@@ -3,7 +3,9 @@
 
 # 语言
 
-[Issues2] [同事们关于FP语言讨论](http://f5f6.github.io/2015/01/25/ft-discussion/) - written by SAT
+[同事们关于FP语言讨论](http://f5f6.github.io/2015/01/25/ft-discussion/) - written by SAT
+
+[Scala中FP和Imperative的简要对比](http://duffqiu.github.io/blog/2015/02/05/fp-or-imperative-with-scala/) -- Duff
 
 『了哥聊Scala』之如何使用SBT搭建开发工程  – written by Duff
 
