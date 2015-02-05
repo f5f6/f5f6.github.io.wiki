@@ -65,28 +65,17 @@
 [站在岸上看DEVOPS](http://calvin1978.blogcn.com/articles/devops.html) 
 : 项目今年要试水(X)AAS，尝试运维自己的产品，便离不开这几年最热的单词—DEVOPS。 趁还在岸上，理解下DEVOPS。-- written by Calvin (未完成)
 
-[Issues2][The Twelve-Factor App](http://12factor.net/)
-: 介绍了开发 SaaS 应用应该考虑的一些原则，构建轻量化、无依赖，适应于云部署的应用。 【Leo荐】
 
 # Cloud
 
-[计划] Openstack, Docker的一些文章，尤其是网络配置的。
-
-[Virtualbox上修复centos7实例](http://duffqiu.github.io/blog/2015/02/02/fix-centos-virtualbox/) – written by Duff&Junjun
 
 #开发工具
 
 [计划][Jhipster](http://jhipster.github.io/), 对于重复编写领域对象的增删改查的管理应用，不胜其烦的业界一直做着两种努力，一是通过强基类和默认大于配置，使得代码尽量少， 比如RoR； 一就是生成代码。 两者并不互斥，JHipster就是两者最新的结合， 基于 Angular.js　＋Spring Boot的架构， 考虑写成文章。 -- Junxiong/Calvin
 
-[Issues2][PlantUML 简介](http://www.slideshare.net/aleung/plantuml)，slides，需要翻墙访问。【Leo】
 
-#开源硬件
-[Arduino](http://neway6655.github.io/open-source%20hardware/2015/01/28/arduino-introduction.html):开源硬件Arduino简介。 -- Neway
 # 未分类
-[Astral](https://app.astralapp.com/dashboard)
-: 当在 GitHub 里收藏（加星）了好多好多的项目后，要查找某个项目就不是那么容易的事情。Astral帮助你用自定义的tag来管理这些项目，还能快速浏览项目的README。 【Leo荐】
+
 
 [ZenHub](https://www.zenhub.io/)
 : ZenHub 提供的 Chrome 浏览器插件，为 GitHub 项目提供看板工具。ZenHub 插件还提供了其他一些便捷的小功能。 【Leo荐】
-
-[Hazelcast Split Brain] (http://neway6655.github.io/hazelcast/2014/10/31/hazelcast-split-brain/), Hazelcast脑裂的产生过程及自动恢复分析。 -- Neway
