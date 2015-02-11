@@ -7,12 +7,14 @@
 
 [Scala中FP和Imperative的简要对比](http://duffqiu.github.io/blog/2015/02/05/fp-or-imperative-with-scala/) -- Duff
 
-『了哥聊Scala』之如何使用SBT搭建开发工程  – written by Duff
+- SBT入门
+   
+   - 『了哥聊Scala』之[如何使用SBT搭建开发工程](http://duffqiu.github.io/blog/2015/02/10/sbt-for-new-user/) : 一步一步搭建一个SBT的工程  – written by Duff
 
-[Getting Start With Sbt](http://aleung.github.io/blog/2014/12/26/getting-start-with-sbt/)
-: sbt初学者的快速参考 【Leo】
+   - [Getting Start With Sbt](http://aleung.github.io/blog/2014/12/26/getting-start-with-sbt/)
+: sbt初学者的快速参考(英文) 【Leo】
 
-[Ivy Introduction for Maven User](http://aleung.github.io/blog/2014/12/26/ivy-introduction-for-maven-user/)
+   - [Ivy Introduction for Maven User](http://aleung.github.io/blog/2014/12/26/ivy-introduction-for-maven-user/)
 : sbt 使用 Ivy 做依赖管理，这里从熟悉 Maven 的用户的角度简单描述一下 Ivy。【Leo】
 
 # 架构
