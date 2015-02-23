@@ -11,6 +11,8 @@
    
    - 『了哥聊Scala』之[如何使用SBT搭建开发工程](http://duffqiu.github.io/blog/2015/02/10/sbt-for-new-user/) : 一步一步搭建一个SBT的工程  – written by Duff
 
+   - 『了哥聊Scala』之[SBT和Jenkins集成](http://duffqiu.github.io/blog/2015/02/23/integrate-sbt-project-jenkins/) : 一步一步构建自动构建环境 – written by Duff
+
    - [Getting Start With Sbt](http://aleung.github.io/blog/2014/12/26/getting-start-with-sbt/)
 : sbt初学者的快速参考(英文) 【Leo】
 
