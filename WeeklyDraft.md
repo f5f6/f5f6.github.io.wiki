@@ -7,6 +7,8 @@
 
 [Scala中FP和Imperative的简要对比](http://duffqiu.github.io/blog/2015/02/05/fp-or-imperative-with-scala/) -- Duff
 
+[Sublime入门以及搭建scala开发环境](http://duffqiu.github.io/blog/2015/02/25/sublime-startup/) -- Duff
+
 - SBT入门
    
    - 『了哥聊Scala』之[如何使用SBT搭建开发工程](http://duffqiu.github.io/blog/2015/02/10/sbt-for-new-user/) : 一步一步搭建一个SBT的工程  – written by Duff
