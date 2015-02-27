@@ -86,3 +86,5 @@ A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20s
 
 [ZenHub](https://www.zenhub.io/)
 : ZenHub 提供的 Chrome 浏览器插件，为 GitHub 项目提供看板工具。ZenHub 插件还提供了其他一些便捷的小功能。 【Leo荐】
+
+[Linux下通过http/https代理使用SSH](http://duffqiu.github.io/blog/2015/02/26/ssh-proxy-in-linux/) -- Duff
