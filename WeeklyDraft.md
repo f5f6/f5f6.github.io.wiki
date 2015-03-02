@@ -79,6 +79,7 @@
 
 [计划][Jhipster](http://jhipster.github.io/), 对于重复编写领域对象的增删改查的管理应用，不胜其烦的业界一直做着两种努力，一是通过强基类和默认大于配置，使得代码尽量少， 比如RoR； 一就是生成代码。 两者并不互斥，JHipster就是两者最新的结合， 基于 Angular.js　＋Spring Boot的架构， 考虑写成文章。 -- Junxiong/Calvin
 
+[Emmet](http://docs.emmet.io/): 号称神级的前端开发工具插件，支持多种编辑器如Eclipse, Notpad++, Sublime... 【Duff荐】
 
 # 未分类
 
