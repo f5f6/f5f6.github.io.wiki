@@ -9,15 +9,15 @@
 
 [Sublime入门以及搭建scala开发环境](http://duffqiu.github.io/blog/2015/02/25/sublime-startup/) -- Duff
 
+『了哥聊Scala』之 [Scala2.11版本新特性](http://duffqiu.github.io/blog/2015/03/02/scala211-overview/)  – written by Duff
+
+- 『了哥聊Scala』之[如何将scala作为script语言来作为调用](http://duffqiu.github.io/blog/2015/03/03/scala-script/) -- 就像我们java代码中调用javacript那样 – written by Duff
+
 - SBT入门
-   
-   - 『了哥聊Scala』之 [Scala2.11版本新特性](http://duffqiu.github.io/blog/2015/03/02/scala211-overview/)  – written by Duff
-   
+
    - 『了哥聊Scala』之[如何使用SBT搭建开发工程](http://duffqiu.github.io/blog/2015/02/10/sbt-for-new-user/) : 一步一步搭建一个SBT的工程  – written by Duff
 
    - 『了哥聊Scala』之[SBT和Jenkins集成](http://duffqiu.github.io/blog/2015/02/23/integrate-sbt-project-jenkins/) : 一步一步构建自动构建环境 – written by Duff
-
-   - 『了哥聊Scala』之[如何将scala作为script语言来作为调用](http://duffqiu.github.io/blog/2015/03/03/scala-script/) -- 就像我们java代码中调用javacript那样 – written by Duff
 
    - [Getting Start With Sbt](http://aleung.github.io/blog/2014/12/26/getting-start-with-sbt/)
 : sbt初学者的快速参考(英文) 【Leo】
