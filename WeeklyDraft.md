@@ -11,7 +11,7 @@
 
 『了哥聊Scala』之 [Scala2.11版本新特性](http://duffqiu.github.io/blog/2015/03/02/scala211-overview/)  – written by Duff
 
-- 『了哥聊Scala』之[如何将scala作为script语言来作为调用](http://duffqiu.github.io/blog/2015/03/03/scala-script/) -- 就像我们java代码中调用javacript那样 – written by Duff
+『了哥聊Scala』之[如何将scala作为script语言来作为调用](http://duffqiu.github.io/blog/2015/03/03/scala-script/) -- 就像我们java代码中调用javacript那样 – written by Duff
 
 - SBT入门
 
