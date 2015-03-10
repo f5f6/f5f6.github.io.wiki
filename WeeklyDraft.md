@@ -32,7 +32,7 @@
 如何学好Scala？请给出一条科学的时间线 [1](http://www.zhihu.com/question/26707124/answer/36404470)/[2](http://www.zhihu.com/question/26707124/answer/36476090) 从命令式编程到函数式编程的转变很大，一开始你不需要非常认真的去学一门函数式语言，只要了解它就好了。知道这一派的风格，慢慢喜欢上这样一个程序世界的分支。最重要的，是用函数式语言写程序的人总会感受到乐趣（fun），所以学习函数式语言是非常值得的——虽然刚开始必定会有很多困难，但非常值得。【Leo荐】
 
 # 架构
-
+[gRPC：Google开源的基于HTTP/2和ProtoBuf的通用RPC框架](http://www.infoq.com/cn/news/2015/03/grpc-google-http2-protobuf)
 
 # MQ
 
@@ -78,8 +78,6 @@
 
 (针对S字头产品的(X)AAS 计划)
 
-[站在岸上看DEVOPS](http://calvin1978.blogcn.com/articles/devops.html) 
-: 项目今年要试水(X)AAS，尝试运维自己的产品，便离不开这几年最热的单词—DEVOPS。 趁还在岸上，理解下DEVOPS。-- written by Calvin (未完成)
 
 
 # Cloud
@@ -87,7 +85,6 @@
 
 #开发工具
 
-[计划][Jhipster](http://jhipster.github.io/), 对于重复编写领域对象的增删改查的管理应用，不胜其烦的业界一直做着两种努力，一是通过强基类和默认大于配置，使得代码尽量少， 比如RoR； 一就是生成代码。 两者并不互斥，JHipster就是两者最新的结合， 基于 Angular.js　＋Spring Boot的架构， 考虑写成文章。 -- Junxiong/Calvin
 
 [Emmet](http://docs.emmet.io/): 号称神级的前端开发工具插件，支持多种编辑器如Eclipse, Notpad++, Sublime... 【Duff荐】
 
