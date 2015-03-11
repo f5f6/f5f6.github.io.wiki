@@ -34,7 +34,6 @@
 # 架构
 [gRPC：Google开源的基于HTTP/2和ProtoBuf的通用RPC框架](http://www.infoq.com/cn/news/2015/03/grpc-google-http2-protobuf) Google的姗姗来迟的RPC框架  --Calvin荐
 
-[不变性改变一切，包括微服务](http://www.infoq.com/cn/news/2015/02/Immutability) --Calvin荐
 
 # MQ
 
