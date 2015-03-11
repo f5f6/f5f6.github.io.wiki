@@ -50,6 +50,8 @@
 (对阿里的这个MQ的评论：其用Java对Kafka重新根据自己的需求做了再次实现，而对扩展功能并不开源其实是某种意义的剽窃 -- Duff, 放评论部分？)
 
 
+[NSQ：分布式的实时消息平台](http://www.infoq.com/cn/news/2015/02/nsq-distributed-message-platform)
+
 # ESB / API Management
 
 (针对A字头产品)
@@ -68,6 +70,8 @@
 
 [Esper笔记](http://blog.csdn.net/luonanqin/article/category/1557469 ) ,相比四五百页的[官方文档](http://esper.codehaus.org/esper-5.1.0/doc/reference/en-US/html/index.html)，这十几篇笔记相当亲切。
 
+
+
 # SOA
 
 （针对S字头产品的模块化计划）
@@ -82,6 +86,12 @@
 
 # Cloud
 
+
+# 数据库
+
+[MongoDB 3.0 發布](http://www.infoq.com/cn/news/2015/02/mongodb-3-will-release)，新的數據存儲引擎，據說有7-10倍的写操作性能、降低了80%的存储占用空间、降低了高达95%操作开销 --Calvin薦
+
+[AerospikeDB与Redis性能比较](http://www.infoq.com/cn/news/2015/02/aerospikedb-redis-aws-nosql) Aerospike的功能集真的很不錯，就是用的人不多 -- Calvin薦
 
 #开发工具
 
