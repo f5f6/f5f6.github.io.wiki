@@ -32,7 +32,9 @@
 如何学好Scala？请给出一条科学的时间线 [1](http://www.zhihu.com/question/26707124/answer/36404470)/[2](http://www.zhihu.com/question/26707124/answer/36476090) 从命令式编程到函数式编程的转变很大，一开始你不需要非常认真的去学一门函数式语言，只要了解它就好了。知道这一派的风格，慢慢喜欢上这样一个程序世界的分支。最重要的，是用函数式语言写程序的人总会感受到乐趣（fun），所以学习函数式语言是非常值得的——虽然刚开始必定会有很多困难，但非常值得。【Leo荐】
 
 # 架构
-[gRPC：Google开源的基于HTTP/2和ProtoBuf的通用RPC框架](http://www.infoq.com/cn/news/2015/03/grpc-google-http2-protobuf)
+[gRPC：Google开源的基于HTTP/2和ProtoBuf的通用RPC框架](http://www.infoq.com/cn/news/2015/03/grpc-google-http2-protobuf) Google的姗姗来迟的RPC框架  --Calvin荐
+
+[不变性改变一切，包括微服务](http://www.infoq.com/cn/news/2015/02/Immutability) --Calvin荐
 
 # MQ
 
