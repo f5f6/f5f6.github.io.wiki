@@ -86,7 +86,7 @@
 
 
 # Cloud
-
+[etcd](https://github.com/coreos/etcd)， coreos提供的类似zookeeper的k/v配置数据存储与发现。个人认为比zookeeper简单，并且提供的api是restful的，不像zookeeper那么晦涩难懂
 
 # 数据库
 
