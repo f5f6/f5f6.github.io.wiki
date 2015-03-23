@@ -101,9 +101,13 @@
 
 # 未分类
 
-A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20stack%20on%20android%20%231,%20architecture/), [II](http://saulmm.github.io/a-useful-stack-on-android-2-user-interface/)) 以一个demo应用为例，介绍 Android 应用开发中与界面交互相关的技术。 【Leo荐】
+A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20stack%20on%20android%20%231,%20architecture/), [II](http://saulmm.github.io/a-useful-stack-on-android-2-user-interface/)) 
+: 以一个demo应用为例，介绍 Android 应用开发中与界面交互相关的技术。 【Leo荐】
 
 [ZenHub](https://www.zenhub.io/)
 : ZenHub 提供的 Chrome 浏览器插件，为 GitHub 项目提供看板工具。ZenHub 插件还提供了其他一些便捷的小功能。 【Leo荐】
+
+[Waffle](https://waffle.io/)
+: 也是一个将GitHub项目的issue以看板方式管理的工具，跟ZenHub做成Chrome插件的形式不同，Waffle是一个web app。 【Leo荐】
 
 [Linux下通过http/https代理使用SSH](http://duffqiu.github.io/blog/2015/02/26/ssh-proxy-in-linux/) -- Duff
