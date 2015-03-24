@@ -112,4 +112,5 @@ A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20s
 
 [Linux下通过http/https代理使用SSH](http://duffqiu.github.io/blog/2015/02/26/ssh-proxy-in-linux/) -- Duff
 
-[Practise of Using Graphite](http://neway6655.github.io/graphite/2015/03/24/graphite-usage.html) 【Neway】
+[Practise of Using Graphite](http://neway6655.github.io/graphite/2015/03/24/graphite-usage.html)
+: 从一个使用者的角度，记录实际采用Graphtie收集metrics时遇到的问题及解决办法 【Neway】
