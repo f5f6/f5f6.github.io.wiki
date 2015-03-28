@@ -114,3 +114,9 @@ A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20s
 
 [Practise of Using Graphite](http://neway6655.github.io/graphite/2015/03/24/graphite-usage.html)
 : 从一个使用者的角度，记录项目中采用Graphtie收集业务数据时遇到的问题及解决办法 【Neway】
+
+[SSL Revisit](https://slides.com/homerhuang/ssl)
+: 严肃的网站必须上HTTPS。掌握了这些SSL知识点，今后配证书再也不用靠猜了！【Homer】
+
+[WebLogic](http://slides.com/homerhuang/weblogic-misc)
+: 呃……谈到WebLogic总是有一种淡淡的忧伤。【Homer】
