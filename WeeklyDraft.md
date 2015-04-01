@@ -47,6 +47,10 @@
 
 [Emmet](http://docs.emmet.io/): 号称神级的前端开发工具插件，支持多种编辑器如Eclipse, Notpad++, Sublime... 【Duff荐】
 
+# 程序人生
+
+[工程师效率](http://timyang.net/tao/productive-programmer-2)
+
 # 未分类
 
 A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20stack%20on%20android%20%231,%20architecture/), [II](http://saulmm.github.io/a-useful-stack-on-android-2-user-interface/)) 
