@@ -51,7 +51,7 @@
 
 # 程序人生
 
-[工程师效率](http://timyang.net/tao/productive-programmer-2)
+[工程师效率](http://timyang.net/tao/productive-programmer-2):TimYang, 探讨程序员这个群体这些年效率是变低了还高了
 
 # 未分类
 
