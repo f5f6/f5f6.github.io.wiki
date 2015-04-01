@@ -21,15 +21,7 @@
 
 
 
-
-
-
-
 ## 大数据
-
-
-
-
 
 
 # SOA
@@ -69,7 +61,8 @@ A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20s
 
 [WebLogic](http://slides.com/homerhuang/weblogic-misc)
 : 呃……谈到WebLogic总是有一种淡淡的忧伤。【Homer】
-  好像这两个Slides不是有人讲解的话，光看Slides不易有收获。
+  
+  calvin: 好像以上两个Slides不是有人讲解的话，光看Slides不易有收获。
 
 [CoreOS安装指南](http://duffqiu.github.io/blog/2015/03/29/install-coreos/)
 ： 教你一步一步安装CoreOS   – written by Duff
