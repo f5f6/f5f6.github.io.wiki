@@ -3,10 +3,6 @@
 
 # 语言
 
-
-[Scala中FP和Imperative的简要对比](http://duffqiu.github.io/blog/2015/02/05/fp-or-imperative-with-scala/) -- Duff
-
-
 - SBT入门
 
    - [Getting Start With Sbt](http://aleung.github.io/blog/2014/12/26/getting-start-with-sbt/)
