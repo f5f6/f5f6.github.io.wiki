@@ -15,6 +15,9 @@
 # 架构
 [gRPC：Google开源的基于HTTP/2和ProtoBuf的通用RPC框架](http://www.infoq.com/cn/news/2015/03/grpc-google-http2-protobuf) Google的姗姗来迟的RPC框架  --Calvin荐
 
+[在线数据迁移经验：如何为正在飞行的飞机更换引擎](http://www.infoq.com/cn/articles/online-data-migration-experience)
+: 微博架构师在InfoQ上写的文章。
+
 
 # MQ
 
