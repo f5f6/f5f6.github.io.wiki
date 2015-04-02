@@ -15,12 +15,9 @@
 # 架构
 [gRPC：Google开源的基于HTTP/2和ProtoBuf的通用RPC框架](http://www.infoq.com/cn/news/2015/03/grpc-google-http2-protobuf) Google的姗姗来迟的RPC框架  --Calvin荐
 
-
-
 [Esper学习笔记](http://blog.csdn.net/luonanqin/article/category/1557469)
 : 相比七百九十二页的[官方文档](http://esper.codehaus.org/esper-5.1.0/doc/reference/en-US/html/index.html)，这十几篇笔记相当亲切 -- Calvin荐
 
-[Http 2.0的奇妙日常](http://www.alloyteam.com/2015/03/http2-0-di-qi-miao-ri-chang/) Http2.0的生动介绍。
 
 # MQ
 
@@ -29,12 +26,6 @@
 
 ## 大数据
 
-
-# SOA
-
-（针对S字头产品的模块化计划）
-
-系统集成模式之一:[标准化模式Normalizer](http://duffqiu.github.io/blog/2015/02/02/integration-pattern-normalizer/)以及[规范化数据流模式](http://duffqiu.github.io/blog/2015/02/02/integration-pattern-canonical-data-model/) – written by Duff
 
 
 
