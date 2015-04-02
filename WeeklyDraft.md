@@ -40,9 +40,7 @@
 
 [Emmet](http://docs.emmet.io/): 号称神级的前端开发工具插件，支持多种编辑器如Eclipse, Notpad++, Sublime... 【Duff荐】
 
-# 程序人生
 
-[工程师效率](http://timyang.net/tao/productive-programmer-2):TimYang, 探讨程序员这个群体这些年效率是变低了还高了
 
 # 未分类
 
