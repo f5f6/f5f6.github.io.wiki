@@ -17,7 +17,7 @@
 
 [Esper学习笔记](http://blog.csdn.net/luonanqin/article/category/1557469)
 : 相比七百九十二页的[官方文档](http://esper.codehaus.org/esper-5.1.0/doc/reference/en-US/html/index.html)，这十几篇笔记相当亲切 -- Calvin荐
-
+[Linux & TCP相关内核参数的总结](http://weibo.com/p/230418e59371cc0102vg4n)
 
 # MQ
 
