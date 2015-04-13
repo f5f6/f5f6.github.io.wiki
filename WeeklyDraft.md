@@ -66,4 +66,7 @@ A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20s
 [CoreOS安装指南](http://duffqiu.github.io/blog/2015/03/29/install-coreos/)
 ： 教你一步一步安装CoreOS   – written by Duff
 
+
+[如何使用linux cgroup](http://tiewei.github.io/devops/howto-use-cgroup/) -- 【Duff荐】
+
 [Jekyll 与 Swagger UI 集成](http://aleung.github.io/blog/2015/04/03/jekyll-swagger-ui/) 【Leo】
