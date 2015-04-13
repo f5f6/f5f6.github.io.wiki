@@ -69,4 +69,6 @@ A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20s
 
 [如何使用linux cgroup](http://tiewei.github.io/devops/howto-use-cgroup/) -- 【Duff荐】
 
+[初步了解linux lxc](http://www.flockport.com/lxc-guide/) -- 【Duff荐】
+
 [Jekyll 与 Swagger UI 集成](http://aleung.github.io/blog/2015/04/03/jekyll-swagger-ui/) 【Leo】
