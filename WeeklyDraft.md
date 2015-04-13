@@ -71,4 +71,6 @@ A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20s
 
 [初步了解linux lxc](http://www.flockport.com/lxc-guide/) -- 【Duff荐】
 
+[LXC的系列讲座](http://www.stgraber.org/2013/12/20/lxc-1-0-blog-post-series/)  -- 【Duff荐】
+
 [Jekyll 与 Swagger UI 集成](http://aleung.github.io/blog/2015/04/03/jekyll-swagger-ui/) 【Leo】
