@@ -3,74 +3,20 @@
 
 # 语言
 
-- SBT入门
-
-   - [Getting Start With Sbt](http://aleung.github.io/blog/2014/12/26/getting-start-with-sbt/)
-: sbt初学者的快速参考(英文) 【Leo】
-
-   - [Ivy Introduction for Maven User](http://aleung.github.io/blog/2014/12/26/ivy-introduction-for-maven-user/)
-: sbt 使用 Ivy 做依赖管理，这里从熟悉 Maven 的用户的角度简单描述一下 Ivy。【Leo】
-
 
 # 架构
-[gRPC：Google开源的基于HTTP/2和ProtoBuf的通用RPC框架](http://www.infoq.com/cn/news/2015/03/grpc-google-http2-protobuf) Google的姗姗来迟的RPC框架  --Calvin荐
-
-[Esper学习笔记](http://blog.csdn.net/luonanqin/article/category/1557469)
-: 相比七百九十二页的[官方文档](http://esper.codehaus.org/esper-5.1.0/doc/reference/en-US/html/index.html)，这十几篇笔记相当亲切 -- Calvin荐
-[Linux & TCP相关内核参数的总结](http://weibo.com/p/230418e59371cc0102vg4n)
-
-# MQ
-
-
-
-
-## 大数据
-
-
 
 
 # Cloud
 
+# 分布式服务
+
+[http://aleung.github.io/blog/2016/11/05/Consul-unstable/](http://aleung.github.io/blog/2016/11/05/Consul-unstable/) -- Leo
 
 # 数据库
 
-[MongoDB 3.0 發布](http://www.infoq.com/cn/news/2015/02/mongodb-3-will-release)，新的數據存儲引擎，據說有7-10倍的写操作性能、降低了80%的存储占用空间、降低了高达95%操作开销 --Calvin薦
+# 工具
 
-#开发工具
-
-[Emmet](http://docs.emmet.io/): 号称神级的前端开发工具插件，支持多种编辑器如Eclipse, Notpad++, Sublime... 【Duff荐】
-
-
+[安装一台黑苹果](http://aleung.github.io/blog/2016/04/11/mac-installation/) -- Leo
 
 # 未分类
-
-A useful stack on android ([I](http://saulmm.github.io/2015/02/02/A%20useful%20stack%20on%20android%20%231,%20architecture/), [II](http://saulmm.github.io/a-useful-stack-on-android-2-user-interface/)) 
-: 以一个demo应用为例，介绍 Android 应用开发中与界面交互相关的技术。 【Leo荐】
-
-[ZenHub](https://www.zenhub.io/)
-: ZenHub 提供的 Chrome 浏览器插件，为 GitHub 项目提供看板工具。ZenHub 插件还提供了其他一些便捷的小功能。 【Leo荐】
-
-[Waffle](https://waffle.io/)
-: 也是一个将GitHub项目的issue以看板方式管理的工具，跟ZenHub做成Chrome插件的形式不同，Waffle是一个web app。 【Leo荐】
-
-[Linux下通过http/https代理使用SSH](http://duffqiu.github.io/blog/2015/02/26/ssh-proxy-in-linux/) -- Duff
-
-[SSL Revisit](https://slides.com/homerhuang/ssl)
-: 严肃的网站必须上HTTPS。掌握了这些SSL知识点，今后配证书再也不用靠猜了！【Homer】
-
-[WebLogic](http://slides.com/homerhuang/weblogic-misc)
-: 呃……谈到WebLogic总是有一种淡淡的忧伤。【Homer】
-  
-  calvin: 好像以上两个Slides不是有人讲解的话，光看Slides不易有收获。
-
-[CoreOS安装指南](http://duffqiu.github.io/blog/2015/03/29/install-coreos/)
-： 教你一步一步安装CoreOS   – written by Duff
-
-
-[如何使用linux cgroup](http://tiewei.github.io/devops/howto-use-cgroup/) -- 【Duff荐】
-
-[初步了解linux lxc](http://www.flockport.com/lxc-guide/) -- 【Duff荐】
-
-[LXC的系列讲座](http://www.stgraber.org/2013/12/20/lxc-1-0-blog-post-series/)  -- 【Duff荐】
-
-[Jekyll 与 Swagger UI 集成](http://aleung.github.io/blog/2015/04/03/jekyll-swagger-ui/) 【Leo】
